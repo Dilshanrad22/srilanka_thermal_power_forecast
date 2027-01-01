@@ -6,3 +6,4 @@ catboost
 streamlit
 matplotlib
 joblib
+pytest
