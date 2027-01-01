@@ -1,0 +1,6 @@
+,CV_MAE,MAE,RMSE,R2
+Previous day,2.007,1.574,2.255,0.566
+Linear Regression,1.546,1.848,2.291,0.552
+LightGBM,1.495,1.187,1.839,0.712
+CatBoost,1.513,1.298,1.872,0.701
+Voting ensemble,1.495,1.205,1.832,0.714

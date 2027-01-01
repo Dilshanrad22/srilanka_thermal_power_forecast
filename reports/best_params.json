@@ -1,0 +1,17 @@
+{
+  "LightGBM": {
+    "estimator__subsample": 0.7,
+    "estimator__reg_lambda": 1,
+    "estimator__num_leaves": 7,
+    "estimator__n_estimators": 100,
+    "estimator__min_child_samples": 40,
+    "estimator__learning_rate": 0.05,
+    "estimator__colsample_bytree": 0.7
+  },
+  "CatBoost": {
+    "estimator__learning_rate": 0.03,
+    "estimator__l2_leaf_reg": 3,
+    "estimator__iterations": 800,
+    "estimator__depth": 3
+  }
+}
